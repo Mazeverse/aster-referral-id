@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asterref.complexcon.net/sitemap.xml
